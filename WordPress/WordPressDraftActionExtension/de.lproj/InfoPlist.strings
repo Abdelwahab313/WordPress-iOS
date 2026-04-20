@@ -1,11 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>CFBundleDisplayName</key>
-    <string>Als Entwurf speichern</string>
-    <key>CFBundleName</key>
-    <string>Als Entwurf speichern</string>
-  </dict>
-</plist>
+/* Name of the "Save as Draft" action as it should appear in the iOS Share Sheet when sharing content from other apps to WordPress */
+CFBundleDisplayName = "Als Entwurf speichern";
+
+/* Name of the "Save as Draft" action as it should appear in the iOS Share Sheet when sharing content from other apps to WordPress. Must be less than 16 characters long. Typically the same text as CFBundleDisplayName, but could be shorter if needed. */
+CFBundleName = "Als Entwurf";

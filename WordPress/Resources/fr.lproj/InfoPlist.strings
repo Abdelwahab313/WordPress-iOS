@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>NSCameraUsageDescription</key>
-    <string>Pour prendre des photos ou réaliser des vidéos à utiliser dans vos articles.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>WordPress souhaiterait ajouter votre emplacement aux articles sur les sites pour lesquels vous avez activé la géolocalisation.</string>
-    <key>NSLocationWhenInUseUsageDescription</key>
-    <string>WordPress souhaiterait ajouter votre emplacement aux articles sur les sites pour lesquels vous avez activé la géolocalisation.</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>Autoriser l’accès au micro pour enregistrer le son dans vos vidéos.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>Pour ajouter des photos ou des vidéos à vos articles.</string>
-  </dict>
-</plist>
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationUsageDescription = "fr: WordPress would like to add your location to posts on sites where you have enabled geotagging.";
+
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationWhenInUseUsageDescription = "fr: WordPress would like to add your location to posts on sites where you have enabled geotagging.";
+
+/* Sentence to justify why the app is asking permission from the user to use their camera. */
+NSCameraUsageDescription = "fr: To take photos or videos to use in your posts.";
+
+/* Sentence to justify why the app asks permission from the user to access their Media Library. */
+NSPhotoLibraryUsageDescription = "fr: To add photos or videos to your posts.";
+
+/* Sentence to justify why the app asks permission from the user to access the device microphone. */
+NSMicrophoneUsageDescription = "fr: Enable microphone access to record sound in your videos.";

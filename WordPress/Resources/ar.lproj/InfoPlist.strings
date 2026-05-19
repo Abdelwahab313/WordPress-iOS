@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>NSCameraUsageDescription</key>
-    <string>لالتقاط صور أو مقاطع فيديو لاستخدامها في مقالاتك.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>ترغب وردبريس في إضافة مكانك إلى مقالاتك على الموقع حيث قمت بتمكين تحديد الموقع الجغرافي.</string>
-    <key>NSLocationWhenInUseUsageDescription</key>
-    <string>ترغب وردبريس في إضافة مكانك إلى مقالاتك على الموقع حيث قمت بتمكين تحديد الموقع الجغرافي.</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>قم بتمكين الوصول إلى الميكروفون لتسجيل الصوت في فيديوهاتك.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>لإضافة صور أو مقاطع فيديو إلى مقالاتك.</string>
-  </dict>
-</plist>
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationUsageDescription = "ar: WordPress would like to add your location to posts on sites where you have enabled geotagging.";
+
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationWhenInUseUsageDescription = "ar: WordPress would like to add your location to posts on sites where you have enabled geotagging.";
+
+/* Sentence to justify why the app is asking permission from the user to use their camera. */
+NSCameraUsageDescription = "ar: To take photos or videos to use in your posts.";
+
+/* Sentence to justify why the app asks permission from the user to access their Media Library. */
+NSPhotoLibraryUsageDescription = "ar: To add photos or videos to your posts.";
+
+/* Sentence to justify why the app asks permission from the user to access the device microphone. */
+NSMicrophoneUsageDescription = "ar: Enable microphone access to record sound in your videos.";

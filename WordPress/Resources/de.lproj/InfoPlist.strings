@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>NSCameraUsageDescription</key>
-    <string>Um Fotos oder Videos für deine Beiträge aufzunehmen.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>Darf WordPress zu Beiträgen auf Websites, auf denen du Geotagging aktiviert hast, deinen Standort hinzufügen?</string>
-    <key>NSLocationWhenInUseUsageDescription</key>
-    <string>Darf WordPress zu Beiträgen auf Websites, auf denen du Geotagging aktiviert hast, deinen Standort hinzufügen?</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>Aktiviere den Mikrofonzugriff, um in deinen Videos Ton aufzeichnen zu können.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>Um deinen Beiträgen Fotos oder Videos hinzuzufügen.</string>
-  </dict>
-</plist>
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationUsageDescription = "WordPress möchte Ihren Standort zu Beiträgen auf Websites hinzufügen, auf denen Sie die Geotagging-Funktion aktiviert haben.";
+
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationWhenInUseUsageDescription = "WordPress möchte Ihren Standort zu Beiträgen auf Websites hinzufügen, auf denen Sie die Geotagging-Funktion aktiviert haben.";
+
+/* Sentence to justify why the app is asking permission from the user to use their camera. */
+NSCameraUsageDescription = "Um Fotos oder Videos aufzunehmen, die Sie in Ihren Beiträgen verwenden können.";
+
+/* Sentence to justify why the app asks permission from the user to access their Media Library. */
+NSPhotoLibraryUsageDescription = "Um Fotos oder Videos zu Ihren Beiträgen hinzuzufügen.";
+
+/* Sentence to justify why the app asks permission from the user to access the device microphone. */
+NSMicrophoneUsageDescription = "Aktivieren Sie den Mikrofonzugriff, um Ton in Ihren Videos aufzunehmen.";

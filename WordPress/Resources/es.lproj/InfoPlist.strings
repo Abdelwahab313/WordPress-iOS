@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>NSCameraUsageDescription</key>
-    <string>Para hacer las fotos o vídeos que deseas usar en tus entradas.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>WordPress desea añadir tu ubicación a las entradas en los sitios en los que has activado el geoetiquetado.</string>
-    <key>NSLocationWhenInUseUsageDescription</key>
-    <string>WordPress desea añadir tu ubicación a las entradas en los sitios en los que has activado el geoetiquetado.</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>Activa el acceso al micrófono para poder grabar sonido en tus vídeos.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>Para añadir fotos o vídeos en tus entradas.</string>
-  </dict>
-</plist>
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationUsageDescription = "WordPress desea agregar tu ubicación a las publicaciones en los sitios donde hayas habilitado el etiquetado geográfico.";
+
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationWhenInUseUsageDescription = "WordPress desea agregar tu ubicación a las publicaciones en los sitios donde hayas habilitado el etiquetado geográfico.";
+
+/* Sentence to justify why the app is asking permission from the user to use their camera. */
+NSCameraUsageDescription = "Para tomar fotos o videos que puedas usar en tus publicaciones.";
+
+/* Sentence to justify why the app asks permission from the user to access their Media Library. */
+NSPhotoLibraryUsageDescription = "Para añadir fotos o vídeos a tus publicaciones.";
+
+/* Sentence to justify why the app asks permission from the user to access the device microphone. */
+NSMicrophoneUsageDescription = "Habilita el acceso al micrófono para grabar sonido en tus vídeos.";

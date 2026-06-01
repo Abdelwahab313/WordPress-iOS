@@ -1,17 +1,14 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<!--Warning: Auto-generated file, do not edit.-->
-<plist version="1.0">
-  <dict>
-    <key>NSCameraUsageDescription</key>
-    <string>لالتقاط صور أو مقاطع فيديو لاستخدامها في مقالاتك.</string>
-    <key>NSLocationUsageDescription</key>
-    <string>ترغب وردبريس في إضافة مكانك إلى مقالاتك على الموقع حيث قمت بتمكين تحديد الموقع الجغرافي.</string>
-    <key>NSLocationWhenInUseUsageDescription</key>
-    <string>ترغب وردبريس في إضافة مكانك إلى مقالاتك على الموقع حيث قمت بتمكين تحديد الموقع الجغرافي.</string>
-    <key>NSMicrophoneUsageDescription</key>
-    <string>قم بتمكين الوصول إلى الميكروفون لتسجيل الصوت في فيديوهاتك.</string>
-    <key>NSPhotoLibraryUsageDescription</key>
-    <string>لإضافة صور أو مقاطع فيديو إلى مقالاتك.</string>
-  </dict>
-</plist>
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationUsageDescription = "يرغب ووردبريس في إضافة موقعك إلى المنشورات على المواقع التي قمت بتمكين خاصية تحديد الموقع الجغرافي فيها.";
+
+/* This sentence is shown when the app asks permission from the user to use their location. */
+NSLocationWhenInUseUsageDescription = "يرغب ووردبريس في إضافة موقعك إلى المنشورات على المواقع التي قمت بتمكين خاصية تحديد الموقع الجغرافي فيها.";
+
+/* Sentence to justify why the app is asking permission from the user to use their camera. */
+NSCameraUsageDescription = "لالتقاط الصور أو مقاطع الفيديو لاستخدامها في منشوراتك.";
+
+/* Sentence to justify why the app asks permission from the user to access their Media Library. */
+NSPhotoLibraryUsageDescription = "لإضافة صور أو مقاطع فيديو إلى منشوراتك.";
+
+/* Sentence to justify why the app asks permission from the user to access the device microphone. */
+NSMicrophoneUsageDescription = "قم بتمكين الوصول إلى الميكروفون لتسجيل الصوت في مقاطع الفيديو الخاصة بك.";
